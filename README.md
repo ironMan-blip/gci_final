@@ -43,6 +43,92 @@ gci_final/
         └── figures/           # PNG charts and results.json, written by the notebook
 ```
 
+## Class diagram
+
+The project has no Python classes. This diagram shows its parts (data, pipeline steps, models, outputs) as classes, and how they connect.
+
+```mermaid
+classDiagram
+    direction LR
+
+    class Client_csv {
+        100,000 rows
+        Customer_ID
+        hnd_price, eqpdays, refurb_new
+        crclscod, asl_flag, area
+        avg3mou, avg6mou, totrev ...
+        ethnic - excluded from model
+    }
+    class Record_csv {
+        100,000 rows
+        Customer_ID
+        rev_Mean, mou_Mean, totmrc_Mean
+        change_mou, drop_blk_Mean, custcare_Mean ...
+        months - tenure
+        churn - target, 49.6%
+    }
+    class CustomerTable {
+        1 row per Customer_ID
+        inner join
+    }
+    class EDA {
+        contract cliff: months 11-12
+        handset age: eqpdays
+        cheap handsets, asl_flag, usage trend
+    }
+    class FeatureEngineering {
+        eqp_to_tenure
+        contract_window - months 10-13
+        recent_vs_life_mou
+        drop_rate, overage_share
+        rev_per_min, active_ratio
+    }
+    class LogisticRegression {
+        baseline, C=0.5
+        ROC-AUC 0.650
+    }
+    class HistGradientBoosting {
+        lr 0.05, max_iter 600, early stopping
+        ROC-AUC 0.694 - CV 0.691
+        lift @ top 20% = 1.47x
+    }
+    class BusinessCase {
+        contact top 45% by risk
+        save 25%, contact $5, subsidy $100
+        net +$410k / 100k customers, ROI 20%
+    }
+    class build_notebook_py {
+        writes final_assignment.ipynb
+    }
+    class final_assignment_ipynb {
+        writes figures/*.png
+        writes figures/results.json
+    }
+    class make_slides_py {
+        reads figures/ + results.json
+        writes slides.pdf - 15 slides
+    }
+    class Submission {
+        ironMan3.ipynb
+        ironMan3.pdf
+        references.txt
+    }
+
+    Client_csv --> CustomerTable : Customer_ID
+    Record_csv --> CustomerTable : Customer_ID
+    CustomerTable --> EDA
+    CustomerTable --> FeatureEngineering
+    FeatureEngineering --> LogisticRegression
+    FeatureEngineering --> HistGradientBoosting
+    HistGradientBoosting --> BusinessCase : churn scores
+    build_notebook_py --> final_assignment_ipynb : generates
+    final_assignment_ipynb ..> EDA : runs
+    final_assignment_ipynb ..> BusinessCase : runs
+    final_assignment_ipynb --> make_slides_py : figures + results.json
+    make_slides_py --> Submission : slides.pdf
+    final_assignment_ipynb --> Submission : notebook copy
+```
+
 ## Data
 
 | File | Rows | Contents |
