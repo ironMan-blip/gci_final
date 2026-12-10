@@ -1,0 +1,224 @@
+{
+  "n_customers": 100000,
+  "churn_rate": 0.49562,
+  "arpu_mean": 58.7199848459021,
+  "arpu_median": 48.195,
+  "cliff_churn": 0.5756680263048364,
+  "cliff_share": 0.24026,
+  "pre_cliff_churn": 0.3183110605629798,
+  "churn_m11": 0.6512641673931997,
+  "churn_m9": 0.2879980324643384,
+  "old_share": 0.45316,
+  "old_churn": 0.5480624944831848,
+  "new_churn": 0.4521615097651964,
+  "eqp_band_churn": {
+    "<6m": 0.41736236154307854,
+    "6\u201312m": 0.4697161403894818,
+    "12\u201318m": 0.5370896016652474,
+    "18\u201324m": 0.5404354006134511,
+    "2\u20133y": 0.5752862389284943,
+    ">3y": 0.6007726980038635
+  },
+  "cheap_handset_churn": 0.574595342230197,
+  "premium_handset_churn": 0.45061022709717286,
+  "cv_auc_mean": 0.6907957908680864,
+  "cv_auc_std": 0.0023320294380246194,
+  "scores": {
+    "Random targeting": {
+      "roc_auc": 0.4972,
+      "accuracy": 0.4998,
+      "precision": 0.4955,
+      "recall": 0.5025,
+      "f1": 0.4989,
+      "precision_top20": 0.4912,
+      "lift_top20": 0.991,
+      "capture_top20": 0.1982
+    },
+    "Logistic Regression": {
+      "roc_auc": 0.6502,
+      "accuracy": 0.6083,
+      "precision": 0.6042,
+      "recall": 0.6079,
+      "f1": 0.606,
+      "precision_top20": 0.6683,
+      "lift_top20": 1.3484,
+      "capture_top20": 0.2697
+    },
+    "Hist Gradient Boosting": {
+      "roc_auc": 0.6941,
+      "accuracy": 0.6376,
+      "precision": 0.6316,
+      "recall": 0.6451,
+      "f1": 0.6383,
+      "precision_top20": 0.7283,
+      "lift_top20": 1.4695,
+      "capture_top20": 0.2939
+    }
+  },
+  "decile_churn": [
+    0.794,
+    0.6626666666666666,
+    0.612,
+    0.5686666666666667,
+    0.5283333333333333,
+    0.4806666666666667,
+    0.43133333333333335,
+    0.37766666666666665,
+    0.31066666666666665,
+    0.19033333333333333
+  ],
+  "confusion": [
+    [
+      9535,
+      5596
+    ],
+    [
+      5277,
+      9592
+    ]
+  ],
+  "top_features": [
+    [
+      "Change in minutes",
+      0.026158002310250627,
+      false
+    ],
+    [
+      "Months in service",
+      0.026061299089933397,
+      true
+    ],
+    [
+      "Handset age (days)",
+      0.024837062574984924,
+      true
+    ],
+    [
+      "Monthly recurring charge",
+      0.012744596793516383,
+      true
+    ],
+    [
+      "Minutes: recent vs lifetime",
+      0.010739508341324778,
+      false
+    ],
+    [
+      "Handset price",
+      0.00681390768586827,
+      true
+    ],
+    [
+      "Geographic area",
+      0.006005476265235443,
+      false
+    ],
+    [
+      "Credit class",
+      0.005387625825923381,
+      false
+    ],
+    [
+      "Length of residence",
+      0.0052693315957176075,
+      false
+    ],
+    [
+      "Change in revenue",
+      0.00437531126153703,
+      false
+    ],
+    [
+      "Revenue per minute",
+      0.00375135983043251,
+      false
+    ],
+    [
+      "Handset age \u00f7 tenure",
+      0.00277766404401123,
+      true
+    ]
+  ],
+  "segments": [
+    {
+      "segment": "Contract window + old handset",
+      "customers": 4870,
+      "actual_churn": 0.6168,
+      "predicted": 0.6108
+    },
+    {
+      "segment": "Old handset",
+      "customers": 12214,
+      "actual_churn": 0.5422,
+      "predicted": 0.5471
+    },
+    {
+      "segment": "Contract window",
+      "customers": 2361,
+      "actual_churn": 0.4989,
+      "predicted": 0.4923
+    },
+    {
+      "segment": "Other",
+      "customers": 10555,
+      "actual_churn": 0.3851,
+      "predicted": 0.3833
+    }
+  ],
+  "best_share": 0.45,
+  "best_benefit": 2435065.0500004804,
+  "best_cost": 2025000.0,
+  "best_net": 410065.0500004801,
+  "best_roi": 0.20250125925949633,
+  "random_net_same_share": -88049.92500003506,
+  "churners_saved": 7271.666666666667,
+  "assumptions": {
+    "margin": 0.5,
+    "months": 12,
+    "save_rate": 0.25,
+    "contact": 5.0,
+    "subsidy": 100.0,
+    "uptake": 0.4
+  },
+  "sensitivity": {
+    "index": [
+      "10%",
+      "15%",
+      "25%",
+      "35%"
+    ],
+    "columns": [
+      "$50",
+      "$100",
+      "$150",
+      "$200"
+    ],
+    "values": [
+      [
+        -0.151,
+        -1.051,
+        -1.951,
+        -2.851
+      ],
+      [
+        0.336,
+        -0.564,
+        -1.464,
+        -2.364
+      ],
+      [
+        1.31,
+        0.41,
+        -0.49,
+        -1.39
+      ],
+      [
+        2.284,
+        1.384,
+        0.484,
+        -0.416
+      ]
+    ]
+  },
+  "breakeven_save_rate": 0.21
+}

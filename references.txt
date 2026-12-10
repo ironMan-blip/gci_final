@@ -1,0 +1,11 @@
+[1] CTIA (2025). 2025 Annual Wireless Industry Survey highlights, via Benton Institute. https://www.benton.org/headlines/ctia-2025-annual-survey-highlights
+[2] GSMA Intelligence (2025). The Mobile Economy North America 2025. https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/northamerica/
+[3] RCR Wireless News (24 Apr 2025). Verizon takes hit on postpaid churn but hits back with record Q1 earnings. https://www.rcrwireless.com/20250424/business/verizon-q1
+[4] Benzinga (Apr 2025). AT&T adds 324 thousand postpaid subscribers in Q1, outpaces Verizon's 289 thousand loss. https://www.benzinga.com/news/earnings/25/04/44947739/
+[5] Reichheld, F. F., & Sasser, W. E. (1990). Zero Defections: Quality Comes to Services. Harvard Business Review, 68(5), 105-111.
+[6] MacTech / Reviews.org (16 Sep 2026). The average smartphone lifespan has jumped 10% year over year, reaching 32 months. https://www.mactech.com/2026/09/16/the-average-smartphone-lifespan-has-jumped-10-year-over-year-reaching-32-months/
+[7] Pedregosa, F. et al. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12, 2825-2830.
+[8] Ke, G. et al. (2017). LightGBM: A Highly Efficient Gradient Boosting Decision Tree. Advances in Neural Information Processing Systems 30.
+[9] Breiman, L. (2001). Random Forests. Machine Learning, 45(1), 5-32.
+[10] GCI World 2026 Final Assignment tutorial notebook and Company A dataset overview (course materials).
+[11] Generative AI used (Claude): <PASTE CHAT URL HERE>

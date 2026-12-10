@@ -1,0 +1,32 @@
+Omnicampus form: https://edu.omnicamp.us/en/courses/170/reports/125/
+(reports/25 does not exist. The correct page is reports/125.)
+
+Files are already named after the Omnicampus account name (ironMan3).
+
+Fields, top to bottom:
+
+1. Report Title
+   Right-Time Upgrade: Churn Prediction PoC for Company A
+
+2. Reference URL
+   Paste everything in references.txt. Replace <PASTE CHAT URL HERE> with this chat's URL first.
+
+3. Notebook
+   Upload ironMan3.ipynb.
+
+4. Q1  Did you use generative AI?
+   1
+
+5. Q2  Which parts did you use it for?
+   1, 2, 3, 4, 5, 6, 7
+
+6. Q3  Which tools did you use?
+   2
+
+7. Q4  How much of the AI-assisted content could you explain in your own words?
+   Answer this yourself, honestly: 1 = all, 2 = most (75-99%), 3 = more than half, 4 = less than half, 5 = little, 6 = not sure.
+
+8. Submitted File
+   Upload ironMan3.pdf.
+
+9. Click Submit.
